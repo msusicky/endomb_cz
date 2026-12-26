@@ -3,7 +3,6 @@
 
 from __future__ import annotations
 
-import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -13,7 +12,6 @@ NAV = [
     ("kdenasnajdete", "Kde nás najdete", "Kde nás najdete"),
     ("kontakt", "Kontakt", "Kontakt"),
     ("ordinacni_hodiny", "Ordinační hodiny", "Ordinační hodiny"),
-    ("poradna", "Poradna", "E-poradna"),
     ("odkazy", "Zajímavé odkazy", "Odkazy"),
     ("clanky", "Články", "Články"),
 ]
@@ -73,7 +71,6 @@ def layout(
   <title>{page_title}</title>
   <meta name="author" content="Chris Herberte http://www.xweb.com.au">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="alternate" type="application/rss+xml" title="Endokrinologická ambulance v Mladé Boleslavi RSS" href="{prefix}rss.xml">
   <link rel="shortcut icon" href="{prefix}images/logo.png" type="image/png">
   <link rel="stylesheet" href="{prefix}css/style.css">
   {extra_head}
@@ -101,26 +98,6 @@ def layout(
             </ul>
           </div>
         </div>
-        <div id="block-search-0" class="block block-search">
-          <h2>Hledat</h2>
-          <div class="content">
-            <form action="{prefix}hledat/" accept-charset="UTF-8" method="get" id="search-block-form">
-              <div class="container-inline">
-                <div class="form-item" id="edit-search-block-form-1-wrapper">
-                  <label for="edit-search-block-form-1">Hledat na tomto webu: </label>
-                  <input type="text" maxlength="128" name="q" id="edit-search-block-form-1" size="15" value="" title="Zadejte hledaný termín." class="form-text">
-                </div>
-                <input type="submit" name="op" id="edit-submit" value="Hledat" class="form-submit">
-              </div>
-            </form>
-          </div>
-        </div>
-        <div id="block-node-0" class="block block-node">
-          <h2>RSS kanál</h2>
-          <div class="content">
-            <a href="{prefix}rss.xml" class="feed-icon"><img src="{prefix}images/feed.png" alt="Syndikovat obsah" title="RSS kanál" width="16" height="16"></a>
-          </div>
-        </div>
       </div>
 
       <div id="contentwraper">
@@ -136,12 +113,11 @@ def layout(
     <div id="footerwraper">
       <div id="footer">
         <span id="designby">
-          &copy; 2008 Endokrinologická ambulance v Mladé Boleslavi : Design by <a href="http://www.xweb.com.au/">Chris Herberte</a>
+          &copy; 2026 Endokrinologická ambulance v Mladé Boleslavi : Design by <a href="http://www.xweb.com.au/">Chris Herberte</a>
         </span>
       </div>
     </div>
   </div>
-  <script src="{prefix}js/search.js" data-root="{prefix}"></script>
 </body>
 </html>
 """
@@ -221,7 +197,6 @@ Tvorba hormonů ve štítné žláze je řízena hormonem TSH (tyreostimulační
 <li class="node_read_more last"><a href="node/6/" title="Přečíst zbytek tohoto příspěvku.">Číst dál</a></li></ul>
   </div>
 </div>
-<a href="rss.xml" class="feed-icon"><img src="images/feed.png" alt="Syndikovat obsah" title="Endokrinologická ambulance v Mladé Boleslavi RSS" width="16" height="16"></a>
 """
 
 PAGES = {
@@ -285,18 +260,6 @@ Pokud jste našimi pacienty a chcete využít email, využijte adresu <a href="m
             submitted=False,
         ),
     ),
-    "poradna/index.html": dict(
-        path="poradna/index.html",
-        title="E-poradna",
-        heading="E-poradna",
-        active="poradna",
-        breadcrumb='<a href="../">Domů</a>',
-        body=node_block(
-            """<p>Pokud máte nějaký zajímavý dotaz, pošlete ho na adresu <a href="mailto:poradna@endomb.cz">poradna@endomb.cz</a></p>
-<p><i>(Např. podstoupil jsem vyšetření xxx a mám hodnoty xxx. Měl bych se obrátit na lékaře?)</i></p>""",
-            submitted=False,
-        ),
-    ),
     "odkazy/index.html": dict(
         path="odkazy/index.html",
         title="Zajímavé odkazy",
@@ -332,18 +295,6 @@ Pokud jste našimi pacienty a chcete využít email, využijte adresu <a href="m
   </div>
 </div>""",
         ),
-    ),
-    "hledat/index.html": dict(
-        path="hledat/index.html",
-        title="Hledat",
-        heading="Hledat",
-        breadcrumb='<a href="../">Domů</a>',
-        body="""<div class="node">
-  <div class="content">
-    <p>Zadejte hledaný výraz do vyhledávacího pole v levém sloupci.</p>
-    <div id="search-results"></div>
-  </div>
-</div>""",
     ),
     "node/26/index.html": dict(
         path="node/26/index.html",
@@ -494,69 +445,9 @@ ALIASES = {
     "node/1/index.html": "../kdenasnajdete/",
     "node/2/index.html": "../kontakt/",
     "node/3/index.html": "../ordinacni_hodiny/",
-    "node/5/index.html": "../poradna/",
     "node/8/index.html": "../odkazy/",
     "node/9/index.html": "../clanky/",
 }
-
-
-SEARCH_INDEX = [
-    {
-        "url": "",
-        "title": "Úvod",
-        "text": "Informace Mapka a rozsah ordinační doby jsou zveřejněny na těchto stránkách. Vzhledem k naplněné kapacitě naší ambulance nové pacienty nepřijímáme. Ke kontaktu s námi používejte výhradně mailovou komunikaci.",
-    },
-    {
-        "url": "kdenasnajdete/",
-        "title": "Kde nás najdete",
-        "text": "Ambulance sídlí v Mladé Boleslavi, na adrese Nerudova 691.",
-    },
-    {
-        "url": "kontakt/",
-        "title": "Kontakt",
-        "text": "Telefon 326 101 101 Mobil 723 162 643 info@endomb.cz poradna@endomb.cz",
-    },
-    {
-        "url": "ordinacni_hodiny/",
-        "title": "Ordinační hodiny",
-        "text": "Pondělí 7-12 Úterý Středa Čtvrtek 7-11:45 12:30-14:45 Pátek 7-12 Přijímáme pouze objednané pacienty.",
-    },
-    {
-        "url": "poradna/",
-        "title": "E-poradna",
-        "text": "Pokud máte nějaký zajímavý dotaz, pošlete ho na adresu poradna@endomb.cz",
-    },
-    {
-        "url": "odkazy/",
-        "title": "Zajímavé odkazy",
-        "text": "Česká lékařská komora Státní ústav pro kontrolu léčiv Mladoboleslavská nemocnice Databáze lékařů Dermatovenerologická ambulance",
-    },
-    {
-        "url": "clanky/",
-        "title": "Články",
-        "text": "Zde se budou postupně objevovat články související s endokrinními chorobami.",
-    },
-    {
-        "url": "node/26/",
-        "title": "Informace",
-        "text": "Mapka a rozsah ordinační doby jsou zveřejněny na těchto stránkách. Nové pacienty nepřijímáme.",
-    },
-    {
-        "url": "node/6/",
-        "title": "Endokrinologie v ČR",
-        "text": "Studium fyziologie a nemocí žlaz s vnitřní sekrecí. Štítná žláza, jod, screening těhotných.",
-    },
-    {
-        "url": "node/20/",
-        "title": "Poruchy funkce štítné žlázy",
-        "text": "TSH TRH hypotyreóza hypertyreóza tyroxin T4 fT4 trijodtyronin T3",
-    },
-    {
-        "url": "node/23/",
-        "title": "Štítná žláza a těhotenství",
-        "text": "Význam štítné žlázy v těhotenství jod tyroxin screening těhotných",
-    },
-]
 
 
 RSS = f"""<?xml version="1.0" encoding="utf-8"?>
@@ -612,9 +503,6 @@ def main() -> None:
         write_page(rel, layout(**kwargs))
     for rel, target in ALIASES.items():
         write_page(rel, alias_page(target))
-    (ROOT / "search-index.json").write_text(
-        json.dumps(SEARCH_INDEX, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
     (ROOT / "rss.xml").write_text(RSS, encoding="utf-8")
 
 

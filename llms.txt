@@ -1,0 +1,149 @@
+# Endokrinologická ambulance v Mladé Boleslavi
+
+> Web endokrinologické ambulance MUDr. Zdeňka Sušického v Mladé Boleslavi. Ambulance sídlí na adrese Nerudova 691, Mladá Boleslav. Nové pacienty v současnosti nepřijímá. Ke kontaktu se má používat výhradně e-mailová komunikace.
+
+Base URL: https://msusicky.github.io/endomb_cz/
+
+Důležité informace:
+
+- Provozovatel: MUDr. Zdeněk Sušický
+- Adresa: Nerudova 691, Mladá Boleslav
+- Telefon: 326 101 101
+- Mobil: 723 162 643 (v ordinační době)
+- E-mail: info@endomb.cz
+- E-mail pro pacienty: poradna@endomb.cz
+- Ambulance přijímá pouze objednané pacienty
+- Vzhledem k naplněné kapacitě ambulance nové pacienty nepřijímá
+- Mapka a rozsah ordinační doby jsou zveřejněny na těchto stránkách
+
+## Stránky
+
+- [Úvod](index.html): Aktuální informace ambulance a přehled článků
+- [Kde nás najdete](kdenasnajdete/): Adresa a mapa
+- [Kontakt](kontakt/): Telefony, e-maily a pokyny k vyšetření
+- [Ordinační hodiny](ordinacni_hodiny/): Rozpis ordinační doby
+- [Odkazy](odkazy/): Související zdravotnické instituce
+- [Články](clanky/): Přehled odborných textů
+- [Informace](node/26/): Aktuální provozní informace ambulance
+- [Endokrinologie v ČR](node/6/): Obecný úvod k endokrinologii a péči o štítnou žlázu
+- [Poruchy funkce štítné žlázy](node/20/): TSH, T4, fT4 a T3
+- [Štítná žláza a těhotenství](node/23/): Význam štítné žlázy a jodu v těhotenství
+
+## Úvod
+
+Mapka a rozsah ordinační doby jsou zveřejněny na těchto stránkách.
+
+Vzhledem k naplněné kapacitě naší ambulance nové pacienty nepřijímáme.
+
+Ke kontaktu s námi používejte výhradně mailovou komunikaci - mail: info@endomb.cz, bližší údaje na tel. čísle 326 101 101.
+
+## Kde nás najdete
+
+Ambulance sídlí v Mladé Boleslavi, na adrese Nerudova 691.
+
+Mapa: https://mapy.cz/zakladni?q=Nerudova%20691%2C%20Mlad%C3%A1%20Boleslav
+
+## Kontakt
+
+Kontaktní údaje:
+- Telefon: 326 101 101
+- Mobil: 723 162 643 (v ordinační době)
+
+Při požadavku na vyšetření v naší ambulanci uvádějte, prosím, jméno, příjmení, ročník narození a informaci, zda jste u mne byli sledováni v nemocnici, případně jméno lékaře, který doporučil Vaše vyšetření na endokrinologii.
+
+Pokud máte konkrétní dotaz a chcete využít email, můžete na adrese info@endomb.cz.
+Pokud jste našimi pacienty a chcete využít email, využijte adresu poradna@endomb.cz.
+
+## Ordinační hodiny
+
+- Pondělí: 7-12
+- Úterý: 7-11:45, 12:30-14:45
+- Středa: 7-11:45, 12:30-14:45
+- Čtvrtek: 7-11:45, 12:30-14:45
+- Pátek: 7-12
+
+Přijímáme pouze objednané pacienty.
+
+## Odkazy
+
+- Česká lékařská komora: http://www.lkcr.cz/
+- Státní ústav pro kontrolu léčiv: http://www.sukl.cz/
+- Mladoboleslavská nemocnice: http://www.klaudianovanemocnice.cz/
+- Databáze lékařů: http://www.hledamlekare.cz/
+- Další databáze lékařů: http://www.znamylekar.cz/
+- Sousední dermatovenerologická ambulance: http://www.dermamb.cz
+
+## Články
+
+Zde se budou postupně objevovat články související s endokrinními chorobami - popis jednotlivých onemocnění, průběh, léčba atd.
+
+### Informace
+
+Mapka a rozsah ordinační doby jsou zveřejněny na těchto stránkách.
+
+Vzhledem k naplněné kapacitě naší ambulance nové pacienty nepřijímáme.
+
+Ke kontaktu s námi používejte výhradně mailovou komunikaci - mail: info@endomb.cz, bližší údaje na tel. čísle 326 101 101.
+
+### Endokrinologie v ČR
+
+V centru pozornosti endokrinologie je studium fyziologie a nemocí žlaz s vnitřní sekrecí. Sledujeme nemocné s onemocněním podvěsku mozkového, nadledvin, štítné žlázy.
+
+Většina pacientů navštěvujících naši ambulanci jsou pacienti s onemocněním štítné žlázy. Výskyt onemocnění štítné žlázy v naší populaci činí asi 5-7%, většinu postižených tvoří ženy. U žen ve středním věku je udáván výskyt tyreopatií až 15-20%.
+
+Nesnadným úkolem zdravotníků je rozlišení, zda případné patologické výsledky laboratorních testů jsou důsledkem onemocnění endokrinních žlaz samotných nebo jde o následek jiných celkových onemocnění nebo jde o fyziologickou reakci organismu např. na stress. Proto by laboratorní odběry hormonálních hladin měly být prováděny u výživově stabilizovaných pacientů bez známek akutního onemocnění, ve standartním režimu (ne např. po noční službě).
+
+Pro správnou činnost štítné žlázy je nezbytný adekvátní příjem jodu. Díky úsilí našich předchůdců endokrinologů padlo rozhodnutí o jodidaci jedlé soli a problematiku jodového deficitu je možné v současné době v naší populaci považovat za vyřešenou. Zvýšené nároky na dodávku jodu jsou v těhotenství a v době kojení, kdy považujeme za nezbytné zdůraznit nutnost zvýšení dodávky jodu v potravě. Je možné doplnění multivitamíny určenými pro těhotné nebo jiný preparát obsahující jod (který je možné zakoupit v lékárně).
+
+V ČR se již několik let hovoří o celoplošném screeningu těhotných. V některých regionech již probíhají pilotní studie. V našem regionu jsme se domluvili na programu sledování tyreopatií u těhotných. Program by měl být zahájen od ledna 2009, v rámci screeningu vrozených vývojových vad bude provedeno i vyšetření TSH, fT4 a antiTPO protilátek. Budou-li nalezeny hraniční nebo patologické výsledky, bude těmto těhotným doporučeno vyšetření v endokrinologické ambulanci. Toto vyšetření bude provedeno do týdne a rozhodne o potřebě léčby nebo sledování těhotné. Chtěl bych však zdůraznit, že se těhotné v žádném případě nemusí těchto vyšetření ani jejich výsledků obávat. Pokud absolvují doporučená vyšetření a budou respektovat naše doporučení, neovlivní případné onemocnění štítné žlázy průběh jejich těhotenství.
+
+### Poruchy funkce štítné žlázy
+
+Následující výčet není úplný a nezabývá se určitými specifickými situacemi. Tvorba hormonů ve štítné žláze je řízena hormonem TSH (tyreostimulační hormon). Ten je tvořen v hypofýze (podvěsku mozkovém). Jeho vyplavení je stimulováno hypotalamickým hormonem TRH, tlumeno zpětnou vazbou hormony štítné žlázy. Jeho hladinu běžně stanovují laboratoře, za normální hladinu je obvykle považováno 0,2-4,3 mIU/l.
+
+Zvýšení TSH svědčí obvykle o snížení tvorby hormonů ve štítné žláze (hypotyreóza), jeho snížení znamená zpravidla zvýšenou funkci štítné žlázy (hypertyreóza). Hladinu TSH ovlivní některé léky, těžká akutní onemocnění, hladovění, stres, fyzická aktivita. Proto pro odběry vyžadujeme, aby byly odebrány v normálním stravovacím a životním režimu, bez akutního onemocnění. Tedy zásadně ne po noční směně.
+
+Tyroxin (T4) je vlastní hormon štítné žlázy, jeho uvolnění je stimulováno tyreostimulačním hormonem (TSH - viz výše). K jeho tvorbě je nezbytný přísun jodu. Laboratoře stanovují jednak celkový tyroxin (T4), jednak volný tyroxin (fT4 resp. volný T4). Přednost dáváme stanovení volného tyroxinu, protože hladina celkového T4 je ovlivňována současnou medikací a hladinou TBG (bílkoviny vázající tyroxin). Za normální hladinu T4 se považují hodnoty 60-150 nmol/l, v případě fT4 pak hladiny 12-23,5 pmol/l. Snížená hladina tyroxinu svědčí pro snížení tvorby hormonů ve štítné žláze (hypotyreózu), jeho zvýšení se vyskytuje při zvýšené funkci štítné žlázy (hypertyreóze).
+
+Trijodtyronin (T3) je nejúčinnějším hormonem štítné žlázy, vzniká dejodací z T4. Jeho stanovení nepatří k základnímu vyšetření funkce štítné žlázy.
+
+Pro posouzení funkce štítné žlázy je nezbytný odběr TSH spolu s T4 nebo lépe TSH s fT4. Zvýšení TSH spolu se snížením T4 (fT4) svědčí pro hypotyreózu periferní (snížení funkce štítné žlázy), snížení TSH spolu se zvýšením T4 (fT4) svědčí pro periferní hypertyreózu (tyreotoxikózu, zvýšení funkce štítné žlázy).
+
+O poruše funkce štítné žlázy nás informují i některé klinické příznaky. Protože jsou vesměs nespecifické, nutí nás na poruchu funkce štítné žlázy myslet. Měli bychom tedy laboratorní odběry provést, ale definitivní vyjádření o funkci štítné žlázy je možné až na základě výsledků laboratorních testů.
+
+### Štítná žláza a těhotenství
+
+Význam štítné žlázy v těhotenství je znám již po staletí. Odedávna se dávalo do souvislosti zvětšení objemu krku u mladých žen a těhotenství. I na některých obrazech starých mistrů a sochách madon si můžeme všimnout strumy. Dnes víme, že toto zvětšení štítné žlázy souvisí se zvýšenými nároky na produkci tyroxinu v těhotenství.
+
+V těhotenství stoupají hladiny "ženských" hormonů (např. estrogenu) a v důsledku toho stoupá množství TBG (bílkoviny vázající tyroxin) a zvyšuje se množství vázaného tyroxinu. Protože biologicky účinný je jen volný tyroxin, musí být jeho hladina udržována v relativně kostantním rozmezí a celková produkce tyroxinu ve štítné žláze se tedy musí zvýšit. S tím souvisí i zvýšená potřeba jodu v těhotenství. Navíc u těhotných dochází i ke zvýšeným ztrátám jodu močí. Při nedostatku jodu štítná žláza nemůže produkovat dostatečné množství hormonů, zvětšuje se a uzlovatí. Hluboký nedostatek jodu a tyroxinu vede k poruchám vývoje plodu a k poruše psychiky a růstu u novorozence - tedy kretenismu. Kretenismus se naštěstí již v naší populaci nevyskytuje. V nedávné době se však zjistilo, že i mírnější nedostatek jodu nebo tyroxinu negativně ovlivňuje vývoj plodu a může vést k poruchám psychomotorického vývoje narozených dětí a k poruše intelektu, který je mnohdy zjistitelný až v období školní docházky. Se sníženou hladinou tyroxinu u matky mohou souviset poruchy pozornosti, syndrom hyperaktivity u dítěte.
+
+Výskyt poruch funkce štítné žlázy u těhotných se odhaduje na 5-10%. To vedlo k hledání rizikových skupin pacientek, které by měly mít v období těhotenství provedeny odběry ke stanovení hormonů štítné žlázy. Jsou to ženy s výskytem tyreopatií v rodinné anamnéze, s laboratorními nebo klinickými příznaky poruchy funkce štítné žlázy, diabetičky, ženy léčené pro neplodnost, s předčasným porodem nebo spontánním potratem v anamnéze, s léčbou štítné žlázy před těhotenstvím, s anamnézou ozáření v oblasti krku nebo horní poloviny těla, léčbou interferonem nebo lithiem.
+
+V některých oblastech se v současné době provádí celoplošný screening (vyšetření všech těhotných co nejdříve po zjištění těhotenství), vyšetřujeme TSH, fT4 a antiTPO protilátky. Vyhodnocení výsledků hormonálních hladin v těhotenství však není jednoduché, protože je třeba vzít v úvahu, v kolikátém týdnu těhotenství byly odběry prováděny. Například zvýšení hCG (choriového gonadotropinu) v počátku těhotenství zvyšuje produkci tyroxinu ve štítné žláze a v tomto období není převapením nález snížení hladiny TSH.
+
+Neléčená porucha funkce štítné žlázy může tedy průběh těhotenství komplikovat. Pokud je však včas zachycena, správně diagnostikována a odpovídajícím způsobem léčena, průběh těhotenství nezkomplikuje.
+
+Ženy, které se pro onemocnění štítné žlázy léčí, by v případě těhotenství neměly léčbu přerušit, ale měly by těhotenství ohlásit svému endokrinologovi a domluvit se na způsobu sledování v těhotenství. Zpravidla je z výše uvedených důvodů potřebné v těhotenství dávku užívaných hormonů štítné žlázy zvýšit.
+
+U většiny těhotných je třeba zvýšit dodávku jodu ve stravě. Je nezbytné, aby měla matka během těhotenství a kojení zajištěn dostatečný přísun jodu pro činnost vlastní i plodové štítné žlázy. Pro štítnou žlázu plodu dodává jod matka a také pro novorozence je přívod jodu zajištěn v mateřském mléce. V těhotenství a během kojení je třeba zvýšit konzumaci mořských produktů na dvě hlavní jídla týdně, přidat i jodem obohacené potraviny. Je možné podávat i jodové tablety (Jodid) nebo multivitamínové tablety obsahující jod. Zvýšení konzumace stolní soli obohacené jodem z důvodů zvýšení příjmu jodu považujeme za nevhodné.
+
+## Optional
+
+Starší oznámení, která zůstávají na webu mimo hlavní menu.
+
+- [Zahájení provozu](node/21/): Oznámení o otevření ambulance
+- [7.5.2009 poradna uzavřena](node/24/): Jednorázové uzavření 7. 5. 2009
+- [Veselé Vánoce](node/17/): Vánoční oznámení s obrázkem
+- [Veselé Vánoce 2012](node/19/): Přání k Vánocům a novému roku 2012
+
+### Zahájení provozu
+
+Otevřeli jsme pro Vás novou endokrinologickou ambulanci. Nabízíme zlepšení dostupnosti endokrinologické péče v regionu, časové a elektronické objednávání pacientů se zkrácením objednací a čekací doby. Mapka a rozsah ordinační doby jsou zveřejněny na těchto stránkách. Objednávání je možné emailem, telefonátem na mobil v pracovní době nebo na pevnou linku, kde je nyní záznamník. Abychom Vás mohli objednat, prosíme o sdělení jména, příjmení, ročníku narození a sdělení kontaktu na Vás.
+
+### 7.5.2009 poradna uzavřena
+
+7.5.2009 bude endokrinologická poradna uzavřena z důvodu konání výběrového řízení na Krajském úřadě. Pokud jste objednáni na tento den, kontaktujte nás prosím pro přeobjednání. Za způsobené komplikace se omlouváme.
+
+### Veselé Vánoce 2012
+
+Klidné prožití svátků vánočních a šťastný nový rok 2012.
