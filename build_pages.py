@@ -91,7 +91,7 @@ def layout(
     <div id="main">
       <div id="sidebar">
         <div id="block-menu-primary-links" class="block block-menu">
-          <h2>Primární odkazy</h2>
+          <h2>Odkazy</h2>
           <div class="content">
             <ul class="menu">
 {nav_html(prefix, active)}

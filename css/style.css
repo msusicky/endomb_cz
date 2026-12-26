@@ -160,7 +160,7 @@ h2 {
 }
 
 #sitename a {
-  font-size: 28px;
+  font-size: 24px;
   color: #465C67;
 }
 
@@ -172,7 +172,7 @@ h2 {
 #slogan {
   position: absolute;
   top: 40px;
-  font-size: 28px;
+  font-size: 24px;
   font-weight: 700;
   color: #465c67;
   margin-top: 2px;
@@ -269,6 +269,16 @@ li.leaf {
 
 #content p {
   margin: 10px 5px 0 0;
+}
+
+#content .node.sticky .notice {
+  font-size: 16px;
+  line-height: 1.45;
+  color: #555;
+}
+
+#content .node.sticky {
+  margin-bottom: 1.4em;
 }
 
 #footerwraper {
