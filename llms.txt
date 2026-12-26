@@ -21,7 +21,6 @@ Důležité informace:
 - [Úvod](index.html): Aktuální informace ambulance a přehled článků
 - [Kde nás najdete](kdenasnajdete/): Adresa a mapa
 - [Kontakt](kontakt/): Telefony, e-maily a pokyny k vyšetření
-- [Ordinační hodiny](ordinacni_hodiny/): Rozpis ordinační doby
 - [Odkazy](odkazy/): Související zdravotnické instituce
 - [Články](clanky/): Přehled odborných textů
 - [Informace](node/26/): Aktuální provozní informace ambulance
@@ -53,16 +52,6 @@ Při požadavku na vyšetření v naší ambulanci uvádějte, prosím, jméno, 
 
 Pokud máte konkrétní dotaz a chcete využít email, můžete na adrese info@endomb.cz.
 Pokud jste našimi pacienty a chcete využít email, využijte adresu poradna@endomb.cz.
-
-## Ordinační hodiny
-
-- Pondělí: 7-12
-- Úterý: 7-11:45, 12:30-14:45
-- Středa: 7-11:45, 12:30-14:45
-- Čtvrtek: 7-11:45, 12:30-14:45
-- Pátek: 7-12
-
-Přijímáme pouze objednané pacienty.
 
 ## Odkazy
 

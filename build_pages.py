@@ -11,7 +11,6 @@ SITE_URL = "https://msusicky.github.io/endomb_cz"
 NAV = [
     ("kdenasnajdete", "Kde nás najdete", "Kde nás najdete"),
     ("kontakt", "Kontakt", "Kontakt"),
-    ("ordinacni_hodiny", "Ordinační hodiny", "Ordinační hodiny"),
     ("odkazy", "Zajímavé odkazy", "Odkazy"),
     ("clanky", "Články", "Články"),
 ]
@@ -239,27 +238,6 @@ Pokud jste našimi pacienty a chcete využít email, využijte adresu <a href="m
             submitted=False,
         ),
     ),
-    "ordinacni_hodiny/index.html": dict(
-        path="ordinacni_hodiny/index.html",
-        title="Ordinační hodiny",
-        heading="Ordinační hodiny",
-        active="ordinacni_hodiny",
-        breadcrumb='<a href="../">Domů</a>',
-        body=node_block(
-            """<p>&nbsp;</p>
-<table width="200" cellspacing="1" cellpadding="1" border="2" align="center">
-<tbody>
-<tr><td><strong>Pondělí </strong></td><td>7-12</td></tr>
-<tr><td><strong>Úterý</strong></td><td>7-11:45 12:30-14:45</td></tr>
-<tr><td><strong>Středa</strong></td><td>7-11:45 12:30-14:45</td></tr>
-<tr><td><strong>Čtvrtek </strong></td><td>7-11:45 12:30-14:45</td></tr>
-<tr><td><strong>Pátek</strong></td><td>7-12</td></tr>
-</tbody>
-</table>
-<p class="rtecenter"><em>Přijímáme pouze objednané pacienty. </em></p>""",
-            submitted=False,
-        ),
-    ),
     "odkazy/index.html": dict(
         path="odkazy/index.html",
         title="Zajímavé odkazy",
@@ -444,7 +422,6 @@ Vyhodnocení výsledků hormonálních hladin v těhotenství však není jednod
 ALIASES = {
     "node/1/index.html": "../kdenasnajdete/",
     "node/2/index.html": "../kontakt/",
-    "node/3/index.html": "../ordinacni_hodiny/",
     "node/8/index.html": "../odkazy/",
     "node/9/index.html": "../clanky/",
 }
