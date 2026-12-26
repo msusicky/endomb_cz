@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+<channel>
+  <title>Endokrinologická ambulance v Mladé Boleslavi</title>
+  <link>https://msusicky.github.io/endomb_cz/</link>
+  <description></description>
+  <language>cs</language>
+  <item>
+    <title>Informace</title>
+    <link>https://msusicky.github.io/endomb_cz/node/26/</link>
+    <description>Mapka a rozsah ordinační doby jsou zveřejněny na těchto stránkách. Vzhledem k naplněné kapacitě naší ambulance nové pacienty nepřijímáme.</description>
+  </item>
+  <item>
+    <title>Štítná žláza a těhotenství</title>
+    <link>https://msusicky.github.io/endomb_cz/node/23/</link>
+    <description>Význam štítné žlázy v těhotenství je znám již po staletí.</description>
+  </item>
+  <item>
+    <title>Poruchy funkce štítné žlázy</title>
+    <link>https://msusicky.github.io/endomb_cz/node/20/</link>
+    <description>Tvorba hormonů ve štítné žláze je řízena hormonem TSH.</description>
+  </item>
+  <item>
+    <title>Endokrinologie v ČR</title>
+    <link>https://msusicky.github.io/endomb_cz/node/6/</link>
+    <description>V centru pozornosti endokrinologie je studium fyziologie a nemocí žlaz s vnitřní sekrecí.</description>
+  </item>
+</channel>
+</rss>
